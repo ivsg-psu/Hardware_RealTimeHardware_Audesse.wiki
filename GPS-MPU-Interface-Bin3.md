@@ -65,7 +65,7 @@ void gps_bin3_receive_Start_wrapper(void)
 }
 ```
 
-Output wrapper. Called once every simulation step. **u0** is pointer to the data received from GPS.
+Output wrapper. Called once every simulation step. **u0** and **u1** are pointers to the data received from GPS.
 ```
 void gps_bin3_receive_Outputs_wrapper(const uint8_T *u0,
                                       const real_T *u1,
