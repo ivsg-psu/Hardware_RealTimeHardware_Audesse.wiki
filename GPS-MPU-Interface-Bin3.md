@@ -1,5 +1,4 @@
-[mdl_GPSreceiveBin3](https://github.com/ivsg-psu/Hardware_RealTimeHardware_Audesse/blob/main/GPS_MPU_Interface/mdl_GPSreceiveBin3.slx) model receives GPS-bin3 message via RS232. Serial Read block parameters Board, Port, Baudrate, Data length, Data type, and Sample time must be updated based on the GPS configuration and MPU.
-
+[mdl_GPSreceiveBin3](https://github.com/ivsg-psu/Hardware_RealTimeHardware_Audesse/blob/main/GPS_MPU_Interface/mdl_GPSreceiveBin3.slx) model receives GPS-bin3 message via RS232. Serial Read block parameters Board, Port, Baudrate, Data length, Data type, and Sample time must be updated based on the GPS configuration and MPU. This model is tested on Raspberry Pi4 and Hemisphere A325.
 
 ***
 
