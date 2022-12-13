@@ -17,13 +17,28 @@ The newest version of the raspberry pi OS does not build Simulink code properly,
 1. Download the OS image from the [link](https://www.dropbox.com/s/q65v8knit1faeis/FlexCase_CM4_Buster_Restore.zip?dl=0).
 2. With the power disconnected, remove the case, only placing the exposed board on insulating surfaces. If this is your first time doing this, you can see some additional tips at this [link](https://www.audesseinc.com/resources/enclosure-opening/).
 3. Connect a micro-USB data cable from your PC to the FlexCase micro-USB port.
+
+<p align="center">
+<img src="https://github.com/ivsg-psu/Hardware_RealTimeHardware_Audesse/blob/main/wiki_images/Audesse_USB.jpg" width="602" height="451">
+</p>
+
 4. Power up the FlexCase, download, and run [Rpiboot](https://github.com/raspberrypi/usbboot/raw/master/win32/rpiboot_setup.exe) to make the device appear as a boot partition. Ignore all prompts from your PC to format or interact with the drive.
+
+<p align="center">
+<img src="https://github.com/ivsg-psu/Hardware_RealTimeHardware_Audesse/blob/main/wiki_images/Audesse_RPiboot.PNG" width="828" height="216">
+</p>
+
 5. Download, install and run [Raspberry Pi Imager](https://www.raspberrypi.org/software/).
 > 1. If rpiboot was successful, you should be able to select the Rpi MSD for "Choose Storage".
 > 2. For "Choose OS", scroll to the bottom of the menu, select "Use custom" and select the zip file you downloaded in step 1.
 > 3. Click "Write" to flash the OS. This will take several minutes.
+
+<p align="center">
+<img src="https://github.com/ivsg-psu/Hardware_RealTimeHardware_Audesse/blob/main/wiki_images/Audesse_RPiimager.PNG" width="681" height="457">
+</p>
+
 9. Once completed, you can power off the FlexCase and remove the micro-USB to restore normal function.
-> 1. The host name and password are FlexCase01 and audesse_temp
+> 1. The host name and password are **FlexCase01** and **audesse_temp**
 10. Place the case back on. You will hear a click sound after a good fit.
 
 
