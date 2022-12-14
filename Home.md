@@ -45,7 +45,7 @@ The newest version of the raspberry pi OS does not build Simulink code properly,
 ***
 
 **Change default SPI settings:**
-1. Change the default SPI setting from SPI0 to SPI1 by running the below script.
+1. Run the MATLAB code to change the SPI settings. This code allows the user to change the default Raspberry Pi SPI comm channel in a Windows-based MATLAB Raspberry Pi support package installation. This is needed to get the Simulink models to access the appropriate RPi SPI channel on the FlexCase since it uses the RPi CM4.
 ```
 cd C:\ProgramData\MATLAB\;
 possibleDir = dir('**/MW_SPI.c');
