@@ -1,4 +1,4 @@
-Welcome to the Audesse_Programming-MS wiki!
+Welcome to the Audesse_Programming wiki!
 
 
 If FlexCase is not detected, the RPi module might not have rebooted.
