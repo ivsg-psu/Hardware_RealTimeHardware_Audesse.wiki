@@ -6,7 +6,7 @@ If FlexCase is not detected, the RPi module might not have rebooted.
 **Force reboot the RPi module in FlexCase:**
 1. Power up the FlexCase.
 2. Force the Pi to boot by quickly removing and reapplying power to the board (plug/unplug the connector and target 0.25s of a power outage).
-3. Add delay to the MCU model as described under the section 'MCU-MPU Interface (Required to Prevent Damage) in the [link](https://www.audesseinc.com/labs/resources/cm4-adapter/).
+3. Add delay to the MCU model as described under the section 'MCU-MPU Interface (Required to Prevent Damage) in the [link](https://www.audesseinc.com/resources/cm4-adapter/).
 
 
 ***
