@@ -31,7 +31,7 @@ The newest version of the raspberry pi OS does not build Simulink code properly,
 5. Download, install and run [Raspberry Pi Imager](https://www.raspberrypi.org/software/).
 > 1. If rpiboot was successful, you should be able to select the Rpi MSD for "Choose Storage".
 > 2. For "Choose OS", scroll to the bottom of the menu, select "Use custom" and select the zip file you downloaded in step 1.
-> 3. Set the desired settings in the Imager Utility, including enabling SSH and setting the device name, username, and password. You can also decide if you want the device to auto-eject, beep when done, etc.
+> 3. Set the desired settings by clicking the gear icon in the Imager Utility, including enabling SSH and setting the device name, username, and password. You can also decide if you want the device to auto-eject, beep when done, etc.
 > 4. Click "Write" to flash the OS. This will take several minutes.
 
 <p align="center">
@@ -39,7 +39,7 @@ The newest version of the raspberry pi OS does not build Simulink code properly,
 </p>
 
 9. Once completed, you can power off the FlexCase and remove the micro-USB to restore normal function.
-> 1. The host name and password are **FlexCase01** and **audesse_temp**
+> 1. If you did not modify them at step 3 above, the host name and password are **FlexCase01** and **audesse_temp**
 10. Place the case back on. You will hear a click sound after a good fit.
 
 
