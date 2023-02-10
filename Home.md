@@ -31,7 +31,8 @@ The newest version of the raspberry pi OS does not build Simulink code properly,
 5. Download, install and run [Raspberry Pi Imager](https://www.raspberrypi.org/software/).
 > 1. If rpiboot was successful, you should be able to select the Rpi MSD for "Choose Storage".
 > 2. For "Choose OS", scroll to the bottom of the menu, select "Use custom" and select the zip file you downloaded in step 1.
-> 3. Click "Write" to flash the OS. This will take several minutes.
+> 3. Set the desired settings in the Imager Utility, including enabling SSH and setting the device name, username, and password. You can also decide if you want the device to auto-eject, beep when done, etc.
+> 4. Click "Write" to flash the OS. This will take several minutes.
 
 <p align="center">
 <img src="https://github.com/ivsg-psu/Hardware_RealTimeHardware_Audesse/blob/main/wiki_images/Audesse_RPiimager.PNG" width="681" height="457">
