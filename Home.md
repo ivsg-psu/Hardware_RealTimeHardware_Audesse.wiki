@@ -42,8 +42,12 @@ The newest version of the raspberry pi OS does not build Simulink code properly,
 > 1. If you did not modify them at step 3 above, the host name and password are **FlexCase01** and **audesse_temp**
 10. Place the case back on. You will hear a click sound after a good fit.
 
-
 ***
+
+**Post-Flash Configuration**
+1. Enable RS232 serial communications by running ``sudo raspi-config'' and going to Interfaces >> Serial. Select ``No'' for enabling the login shell and ``Yes'' for the serial interface.
+2. Install the PiGPIO library for C-interface for the RPi GPIO by running ``sudo apt install pigio''
+
 
 **Change default SPI settings:**
 1. Run the MATLAB code to change the SPI settings. This code allows the user to change the default Raspberry Pi SPI comm channel in a Windows-based MATLAB Raspberry Pi support package installation. This is needed to get the Simulink models to access the appropriate RPi SPI channel on the FlexCase since it uses the RPi CM4.
