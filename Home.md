@@ -45,7 +45,7 @@ The newest version of the raspberry pi OS does not build Simulink code properly,
 ***
 
 **Post-Flash Configuration**
-1. Enable RS232 serial communications by running ``sudo raspi-config'' and going to Interfaces >> Serial. Select ``No'' for enabling the login shell and ``Yes'' for the serial interface.
+1. Enable RS232 serial communications by running ``sudo raspi-config`` and going to Interfaces >> Serial. Select ``No`` for enabling the login shell and ``Yes`` for the serial interface.
 2. Install the PiGPIO library for C-interface for the RPi GPIO by running ``sudo apt install pigio''
 
 
